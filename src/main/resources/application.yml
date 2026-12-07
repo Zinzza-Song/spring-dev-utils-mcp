@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: my-mcp-server
+
+  main:
+    web-application-type: none
+    banner-mode: off
+
+  ai:
+    mcp:
+      server:
+        name: my-spring-mcp
+        version: 1.0.0
+        stdio: true
+
+logging:
+  pattern:
+    console: ""
